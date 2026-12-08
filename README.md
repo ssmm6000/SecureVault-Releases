@@ -8,12 +8,12 @@
 <br>
 **Your personal encrypted vault for files and digital accounts — on Windows, Android and iPhone**
 
-[![Windows](https://img.shields.io/badge/Windows-1.13.2-0078D6?logo=windows&logoColor=white)](https://github.com/ssmm6000/SecureVault-Releases/releases/tag/v1.13.2)
-[![Android](https://img.shields.io/badge/Android-1.4.1-3DDC84?logo=android&logoColor=white)](https://github.com/ssmm6000/SecureVault-Releases/releases/tag/v1.13.2)
-[![iPhone](https://img.shields.io/badge/iPhone-1.4.1-000000?logo=apple&logoColor=white)](https://github.com/ssmm6000/SecureVault-Releases/releases/tag/v1.13.2)
+[![Windows](https://img.shields.io/badge/Windows-1.13.3-0078D6?logo=windows&logoColor=white)](https://github.com/ssmm6000/SecureVault-Releases/releases/tag/v1.13.3)
+[![Android](https://img.shields.io/badge/Android-1.4.1-3DDC84?logo=android&logoColor=white)](https://github.com/ssmm6000/SecureVault-Releases/releases/tag/v1.13.3)
+[![iPhone](https://img.shields.io/badge/iPhone-1.4.1-000000?logo=apple&logoColor=white)](https://github.com/ssmm6000/SecureVault-Releases/releases/tag/v1.13.3)
 [![Encryption](https://img.shields.io/badge/AES--256-encrypted-087F8C)](#-الأمان-والخصوصية)
 
-[العربية](#العربية) · [English](#english) · [صفحة الإصدار / Release page](https://github.com/ssmm6000/SecureVault-Releases/releases/tag/v1.13.2)
+[العربية](#العربية) · [English](#english) · [صفحة الإصدار / Release page](https://github.com/ssmm6000/SecureVault-Releases/releases/tag/v1.13.3)
 
 📘 **[دليل الاستخدام المصوّر](GUIDE.md)** ([PDF](GUIDE-ar.pdf)) · **[Illustrated User Guide](GUIDE.en.md)** ([PDF](GUIDE-en.pdf))
 
@@ -23,16 +23,16 @@
 
 ## ⬇ التنزيل — Download
 
-كل الملفات في صفحة إصدار واحدة: **[v1.13.2](https://github.com/ssmm6000/SecureVault-Releases/releases/tag/v1.13.2)** (2026-12-08) · All files are on a single release page.
+كل الملفات في صفحة إصدار واحدة: **[v1.13.3](https://github.com/ssmm6000/SecureVault-Releases/releases/tag/v1.13.3)** (2026-12-08) · All files are on a single release page.
 
 | المنصة / Platform | الملف / File | الوصف | Description |
 |---|---|---|---|
-| 🪟 **Windows 1.13.2** | [**SecureVault-Setup-1.13.2.exe**](https://github.com/ssmm6000/SecureVault-Releases/releases/download/v1.13.2/SecureVault-Setup-1.13.2.exe) | النسخة المثبّتة (موصى بها) | Installed edition (recommended) |
-| 🪟 **Windows 1.13.2** | [**SecureVault_Portable-1.13.2.zip**](https://github.com/ssmm6000/SecureVault-Releases/releases/download/v1.13.2/SecureVault_Portable-1.13.2.zip) | النسخة المحمولة: تعمل من فلاش أو هارد خارجي دون تثبيت | Portable: runs from a USB drive with no installation |
-| 🤖 **Android 1.4.1** | [**SecureVault-Android-1.4.1-arm64.apk**](https://github.com/ssmm6000/SecureVault-Releases/releases/download/v1.13.2/SecureVault-Android-1.4.1-arm64.apk) | لأغلب الهواتف الحديثة | Most modern phones |
-| 🤖 **Android 1.4.1** | [SecureVault-Android-1.4.1-arm32.apk](https://github.com/ssmm6000/SecureVault-Releases/releases/download/v1.13.2/SecureVault-Android-1.4.1-arm32.apk) | للهواتف القديمة | Older phones |
-| 🤖 **Android 1.4.1** | [SecureVault-Android-1.4.1-universal.apk](https://github.com/ssmm6000/SecureVault-Releases/releases/download/v1.13.2/SecureVault-Android-1.4.1-universal.apk) | يعمل على أي هاتف (حجم أكبر) | Any phone (larger file) |
-| 🍎 **iPhone 1.4.1** | [**SecureVault-iOS-1.4.1-unsigned.ipa**](https://github.com/ssmm6000/SecureVault-Releases/releases/download/v1.13.2/SecureVault-iOS-1.4.1-unsigned.ipa) | يُثبَّت من الكمبيوتر عبر Sideloadly ([الخطوات](#التثبيت)) | Installed from a PC with Sideloadly ([steps](#installation)) |
+| 🪟 **Windows 1.13.3** | [**SecureVault-Setup-1.13.3.exe**](https://github.com/ssmm6000/SecureVault-Releases/releases/download/v1.13.3/SecureVault-Setup-1.13.3.exe) | النسخة المثبّتة (موصى بها) | Installed edition (recommended) |
+| 🪟 **Windows 1.13.3** | [**SecureVault_Portable-1.13.3.zip**](https://github.com/ssmm6000/SecureVault-Releases/releases/download/v1.13.3/SecureVault_Portable-1.13.3.zip) | النسخة المحمولة: تعمل من فلاش أو هارد خارجي دون تثبيت | Portable: runs from a USB drive with no installation |
+| 🤖 **Android 1.4.1** | [**SecureVault-Android-1.4.1-arm64.apk**](https://github.com/ssmm6000/SecureVault-Releases/releases/download/v1.13.3/SecureVault-Android-1.4.1-arm64.apk) | لأغلب الهواتف الحديثة | Most modern phones |
+| 🤖 **Android 1.4.1** | [SecureVault-Android-1.4.1-arm32.apk](https://github.com/ssmm6000/SecureVault-Releases/releases/download/v1.13.3/SecureVault-Android-1.4.1-arm32.apk) | للهواتف القديمة | Older phones |
+| 🤖 **Android 1.4.1** | [SecureVault-Android-1.4.1-universal.apk](https://github.com/ssmm6000/SecureVault-Releases/releases/download/v1.13.3/SecureVault-Android-1.4.1-universal.apk) | يعمل على أي هاتف (حجم أكبر) | Any phone (larger file) |
+| 🍎 **iPhone 1.4.1** | [**SecureVault-iOS-1.4.1-unsigned.ipa**](https://github.com/ssmm6000/SecureVault-Releases/releases/download/v1.13.3/SecureVault-iOS-1.4.1-unsigned.ipa) | يُثبَّت من الكمبيوتر عبر Sideloadly ([الخطوات](#التثبيت)) | Installed from a PC with Sideloadly ([steps](#installation)) |
 
 > نسخة ويندوز تعمل **14 يوماً تجريبية** بكل المزايا، ثم تحتاج مفتاح تفعيل لإضافة ملفات أو حسابات جديدة (ملفاتك الموجودة تبقى قابلة للفتح والاستخراج دائماً). تطبيقا أندرويد والآيفون مجانيان.
 > <br>
@@ -40,23 +40,17 @@
 
 ### الجديد في هذا الإصدار — What's new
 
-## ما الجديد في 1.13.2 — تحديث أمني
+## ما الجديد في 1.13.3 - فتح أسرع
 
-- **الحافظة:** كلمات المرور ومفتاح الاسترجاع المنسوخة لا تُحفظ في سجل الحافظة (Win+V) ولا تُرفع إلى الحافظة السحابية، وتُمسح تلقائياً بعد 45 ثانية وعند قفل المحفظة أو إغلاق البرنامج.
-- **حماية من فقدان البيانات:** فهرس الملفات والحسابات يُحفظ بطريقة آمنة، فانقطاع الكهرباء أثناء الحفظ لا يُتلف المحفظة.
-- **الملفات التنفيذية:** فتح برنامج أو سكربت من داخل المحفظة يطلب تأكيداً أولاً، لأنه سيعمل بصلاحيات المسؤول.
-- **القفل:** القفل اليدوي يغلق كل النوافذ الفرعية ويمسح الحساب قيد التعديل، كما يفعل القفل التلقائي.
-- **المزامنة والتحديث:** مزامنة أمتن مع الملفات السحابية التالفة، وحماية إضافية أثناء تنزيل التحديثات.
-- تحديث مكتبة الصور Pillow إلى 13.0.0 (تسد ثغرات أمنية معروفة).
+- **فتح أسرع للبرنامج:** تظهر نافذة البرنامج أسرع بشكل ملحوظ عند التشغيل، خصوصاً في أول تشغيل بعد التثبيت. مكتبات مشغّل الفيديو تُحمَّل الآن في الخلفية بعد ظهور النافذة، والشاشات تُجهَّز عند الحاجة إليها.
+- حذف الملفات المؤقتة المتبقية من جلسة سابقة صار في الخلفية، فلا يؤخّر فتح البرنامج.
+- يتضمن كل إصلاحات الأمان في 1.13.2.
 
-## What's new in 1.13.2 — security update
+## What's new in 1.13.3 - faster startup
 
-- **Clipboard:** copied passwords and the recovery key are kept out of Windows clipboard history (Win+V) and cloud clipboard, and are cleared automatically after 45 seconds and when the vault locks or the app closes.
-- **Data-loss protection:** the file index and accounts are saved atomically, so a power cut while saving can no longer corrupt the vault.
-- **Executable files:** opening a program or script from the vault now asks for confirmation first, since it would run with administrator rights.
-- **Locking:** manual lock now closes all dialogs and clears the account being edited, like auto-lock.
-- **Sync and updates:** sync copes with damaged cloud files, and update downloads have extra safeguards.
-- Pillow image library updated to 13.0.0 (fixes known security vulnerabilities).
+- **Faster startup:** the app window appears noticeably sooner, especially on the first launch after installing. The video player libraries now load in the background after the window is shown, and screens are prepared when first needed.
+- Leftover temporary files from a previous session are now wiped in the background, so they no longer delay startup.
+- Includes all security fixes from 1.13.2.
 
 ---
 
